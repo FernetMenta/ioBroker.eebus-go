@@ -15,6 +15,7 @@ const net = require('node:net');
 const { I18n } = require('@iobroker/adapter-core');
 const { DockerManager } = require('@iobroker/plugin-docker');
 const { Hems } = require('./lib/hems');
+const { registerUsedResource } = require('./lib/usedResources');
 
 class EebusGo extends utils.Adapter {
     /**
@@ -394,6 +395,13 @@ class EebusGo extends utils.Adapter {
             const dockerPlugin = this.getPluginInstance('docker');
             if (dockerPlugin) {
                 await dockerPlugin.instanceIsReady();
+            }
+
+            // The container runs in the host network: gRPC on 127.0.0.1:50051 and the EEBUS service on servicePort
+            registerUsedResource(this, 'tcpPort', { port: 50051, bind: '127.0.0.1' }).catch(() => {});
+            const servicePort = Number(this.config.servicePort);
+            if (servicePort > 0) {
+                registerUsedResource(this, 'tcpPort', { port: servicePort }).catch(() => {});
             }
         }
 
