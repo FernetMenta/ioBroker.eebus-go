@@ -1,4 +1,8 @@
 # Older changes
+## 1.3.1 (2026-11-05)
+
+- bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.3
+
 ## 1.3.0 (2026-11-02)
 
 - Update dependencies
