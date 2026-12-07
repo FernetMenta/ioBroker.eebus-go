@@ -168,6 +168,10 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- bump eebus-grpc container to 2.0.5
+
 ### 1.4.0 (2026-12-07)
 
 - (@GermanBluefox) With the Docker container enabled, its ports (gRPC 50051 and the EEBUS service port) are reported to js-controller 8, which warns when a port is used twice
