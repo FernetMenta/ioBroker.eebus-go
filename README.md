@@ -168,6 +168,11 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+
+### **WORK IN PROGRESS**
+
+- bump eebus-grpc container to 2.1.0
+
 ### 1.4.1 (2026-12-07)
 
 - bump eebus-grpc container to 2.0.5
