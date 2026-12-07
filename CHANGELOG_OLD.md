@@ -1,4 +1,9 @@
 # Older changes
+## 1.3.0 (2026-11-02)
+
+- Update dependencies
+- allow to configure a Docker API. enabls use of rootless podman
+
 ## 1.2.0 (2026-08-25)
 
 - Update instructions with info on how to run prebuilt binaries instead of a docker container

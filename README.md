@@ -168,7 +168,7 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.4.0 (2026-12-07)
 
 - (@GermanBluefox) With the Docker container enabled, its ports (gRPC 50051 and the EEBUS service port) are reported to js-controller 8, which warns when a port is used twice
 - bump dependencies
@@ -190,11 +190,6 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
 ### 1.3.1 (2026-11-05)
 
 - bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.3
-
-### 1.3.0 (2026-11-02)
-
-- Update dependencies
-- allow to configure a Docker API. enabls use of rootless podman
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
