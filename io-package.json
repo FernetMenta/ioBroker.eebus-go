@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "eebus-go",
-    "version": "1.4.1",
+    "version": "1.5.0",
     "news": {
+      "1.5.0": {
+        "en": "bump eebus-grpc container to 2.1.0",
+        "de": "eebus-grpc auf 2.1.0 erhöhen",
+        "ru": "переместить контейнер ebus-grpc в версию 2.1.0",
+        "pt": "mude o contêiner eebus-grpc para 2.1.0",
+        "nl": "verplaats de eebus-grpc-container naar 2.1.0",
+        "fr": "passer le conteneur eebus-grpc à 2.1.0",
+        "it": "porta eebus-grpc a 2.1.0",
+        "es": "subir el contenedor eebus-grpc a 2.1.0",
+        "pl": "wypuść kontener eebus-grpc do wersji 2.1.0",
+        "uk": "перетягніть контейнер eebus-grpc до 2.1.0",
+        "zh-cn": "将 eebus-grpc 容器升级到 2.1.0"
+      },
       "1.4.1": {
         "en": "bump eebus-grpc container to 2.0.5",
         "de": "eebus-grpc auf 2.0.5 erhöhen",
@@ -80,19 +93,6 @@
         "pl": "bump image kontenera do ghcr.io/fernetmenta/eebus-grpc:V2.0.3",
         "uk": "перенесіть зображення контейнера до ghcr.io/fernetmenta/eebus-grpc: v2.0.3",
         "zh-cn": "将容器镜像上传到 ghcr.io/fernetmenta/eebus-grpc: v2.0.3"
-      },
-      "1.3.0": {
-        "en": "Update dependencies\nallow to configure a Docker API. enabls use of rootless podman",
-        "de": "Abhängigkeiten updaten\nermöglicht die Konfiguration einer Docker-API. Rootloser Podman",
-        "ru": "Обновить зависимости\nразрешить настроить Docker API. разрешает использовать podman без root-доступа",
-        "pt": "Atualizar dependências\npermite configurar uma API Docker. Permite usar podman sem raiz",
-        "nl": "Afhankelijkheden bijwerken\nsta toe om een Docker API te configureren. Maakt het gebruik van rootless podman mogelijk",
-        "fr": "Mettre à jour les dépendances\nconfigurer une API Docker. Permet d'utiliser Rootless Podman",
-        "it": "Aggiorna dipendenze\nconfigurare un'API Docker. Usa podman senza root",
-        "es": "Actualizar dependencias\npermitir configurar una API Docker. Permite el uso de podman rooteado",
-        "pl": "Zaktualizuj zależności\nzezwalaj na skonfigurowanie interfejsu API Dockera. umożliwia korzystanie z podmana bez root.",
-        "uk": "Оновлення залежностей\nдозволити налаштувати API-інтерфейс Docker. дозволяє використовувати podman без кореня",
-        "zh-cn": "更新依赖关系\n允许配置 Docker API。启用无根 podman 的使用"
       }
     },
     "titleLang": {
