@@ -1,4 +1,8 @@
 # Older changes
+## 1.3.3 (2026-11-12)
+
+- bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (now really)
+
 ## 1.3.2 (2026-11-12)
 
 - fix(lpc,lpp): discard out-of-order limit read responses

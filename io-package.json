@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "eebus-go",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "news": {
+      "1.5.1": {
+        "en": "fix: reconnect to the gRPC server after a successful (re)start. A stale shutdown flag suppressed all reconnect scheduling (#94)",
+        "de": "Fix: Nach erfolgreichem Start erneut zum gRPC-Server verbinden. Ein veraltetes Shutdown-Flag unterdrückte alle Neuanschlüsse (#94)",
+        "ru": "исправление: переподключитесь к серверу gRPC после успешного (повторного) запуска. Стабильный флаг отключения блокировал все запланированные повторные подключения (#94)",
+        "pt": "correção: reconecte-se ao servidor gRPC após um (re) início. Um sinalizador obsoleto suprimiu todas as reconexões (#94)",
+        "nl": "oplossing: maak opnieuw verbinding met de gRPC-server na een succesvolle (her) start. Een verouderde afsluitvlag onderdrukte alle planningen om opnieuw verbinding te maken (#94)",
+        "fr": "fix : reconnectez-vous au serveur gRPC après un (re) démarrage réussi. Un indicateur d'arrêt obsolète a annulé toute reconnexion (#94)",
+        "it": "fix: riconnettersi al server gRPC dopo un (ri) avvio riuscito. Un flag di shutdown ha eliminato tutti i tempi di riconnessione (#94)",
+        "es": "solución: volver a conectarse al servidor gRPC tras un (re) inicio exitoso. Un indicador de cierre obsoleto suprimió toda la programación de reconexión (#94)",
+        "pl": "poprawka: ponownie połącz się z serwerem gRPC po pomyślnym (ponownym) uruchomieniu. Nieaktualna flaga zamknięcia zablokowała wszystkie planowanie ponownego połączenia (#94)",
+        "uk": "виправлення: повторне підключення до сервера gRPC після успішного (повторного) запуску. Застарілий прапор відключення пригнічує всі планування повторного підключення (#94)",
+        "zh-cn": "修复：成功（重新）启动后重新连接到 gRPC 服务器。过时的关机标志抑制了所有重新连接的调度 (#94)"
+      },
       "1.5.0": {
         "en": "bump eebus-grpc container to 2.1.0",
         "de": "eebus-grpc auf 2.1.0 erhöhen",
@@ -80,19 +93,6 @@
         "pl": "fix (lpc, lpp): odrzuć limit odczytu odpowiedzi poza zamówieniem\nbump image kontenera do ghcr.io/fernetmenta/eebus-grpc:V2.0.4",
         "uk": "виправлення (lpc, lpp): відкинути непорядкові обмеження читання відповідей\nперенесіть зображення контейнера до ghcr.io/fernetmenta/eebus-grpc: v2.0.4",
         "zh-cn": "修复 (lpc, lpp)：丢弃无序限制的读取响应\n将容器镜像上传到 ghcr.io/fernetmenta/eebus-grpc: v2.0.4"
-      },
-      "1.3.1": {
-        "en": "bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "de": "Paketbild auf ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "ru": "переместить изображение контейнера в ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "pt": "mude a imagem para ghcr.io/fernetmenta/eebus-grpc: v2.0.3",
-        "nl": "bump de afbeelding van de container naar ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "fr": "envoyer l'image du conteneur à ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "it": "bump container a ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "es": "cambiar la imagen del contenedor a ghcr.io/fernetmenta/eebus-grpc:v2.0.3",
-        "pl": "bump image kontenera do ghcr.io/fernetmenta/eebus-grpc:V2.0.3",
-        "uk": "перенесіть зображення контейнера до ghcr.io/fernetmenta/eebus-grpc: v2.0.3",
-        "zh-cn": "将容器镜像上传到 ghcr.io/fernetmenta/eebus-grpc: v2.0.3"
       }
     },
     "titleLang": {

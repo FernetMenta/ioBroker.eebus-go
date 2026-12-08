@@ -168,7 +168,7 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.5.1 (2026-12-08)
 
 - fix: reconnect to the gRPC server after a successful (re)start. A stale shutdown flag suppressed all reconnect scheduling (#94)
 
@@ -189,10 +189,6 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
 
 - fix(lpc,lpp): reconnect to the gRPC server when the CS-LPC/CS-LPP event streams drop (#94)
 - bump @iobroker/testing to 6.3.2
-
-### 1.3.3 (2026-11-12)
-
-- bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (now really)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

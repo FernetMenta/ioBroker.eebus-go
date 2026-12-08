@@ -1,6 +1,6 @@
 {
   "name": "iobroker.eebus-go",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Connect to an FNN controlbox for LPC and LPP",
   "author": {
     "name": "FernetMenta",
