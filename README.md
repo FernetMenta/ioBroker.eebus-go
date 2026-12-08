@@ -168,6 +168,10 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- fix: reconnect to the gRPC server after a successful (re)start. A stale shutdown flag suppressed all reconnect scheduling (#94)
+
 ### 1.5.0 (2026-12-07)
 
 - bump eebus-grpc container to 2.1.0
