@@ -17,7 +17,7 @@
     },
     "devDependencies": {
         "@iobroker/eslint-config": "^2.3.4",
-        "@testing-library/jest-dom": "^7.0.1",
+        "@testing-library/jest-dom": "^8.0.0",
         "@testing-library/react": "^16.3.3",
         "@vitejs/plugin-react": "^6.3.0",
         "fast-check": "^4.11.0",
