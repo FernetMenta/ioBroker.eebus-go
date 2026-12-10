@@ -177,7 +177,7 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.5.2 (2026-12-10)
 - fix: support managed containers on remote Docker hosts with an explicit gRPC endpoint and bind address; remote ports are no longer registered as used locally; document security concerns (#112)
 - update dependencies
 
@@ -197,11 +197,6 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
 
 - (@GermanBluefox) With the Docker container enabled, its ports (gRPC 50051 and the EEBUS service port) are reported to js-controller 8, which warns when a port is used twice. Not reported if the Docker host is remote
 - bump dependencies
-
-### 1.3.4 (2026-11-16)
-
-- fix(lpc,lpp): reconnect to the gRPC server when the CS-LPC/CS-LPP event streams drop (#94)
-- bump @iobroker/testing to 6.3.2
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
