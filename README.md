@@ -179,6 +179,7 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
 -->
 ### **WORK IN PROGRESS**
 - fix: support managed containers on remote Docker hosts with an explicit gRPC endpoint and bind address; remote ports are no longer registered as used locally; document security concerns (#112)
+- update dependencies
 
 ### 1.5.1 (2026-12-08)
 
