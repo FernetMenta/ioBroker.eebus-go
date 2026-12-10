@@ -198,6 +198,15 @@ class Options extends Component {
         };
     }
 
+    /** True if the Docker API host is not loopback. Keep in sync with isLocalHost in lib/dockerTarget.js. */
+    isRemoteDockerHost() {
+        const { struct } = this.parseDockerApiUrl(this.props.native.dockerApiUrl || '');
+        const host = String((struct && struct.host) || '')
+            .toLowerCase()
+            .replace(/^\[|\]$/g, '');
+        return !!host && !['localhost', '::1', '::', '0.0.0.0'].includes(host) && !host.startsWith('127.');
+    }
+
     onDockerApiUrlChange = url => {
         // Only persist the human-readable URL on each keystroke. The parsed struct (consumed via
         // ${config.dockerApi}) is written on blur / successful "Test & Enable", not here — writing
@@ -393,8 +402,44 @@ class Options extends Component {
                         type="text"
                         onChange={e => this.props.onChange('grpcEndpoint', e.target.value)}
                         margin="normal"
-                        disabled={!!this.props.native.dockerEnabled}
+                        disabled={!!this.props.native.dockerEnabled && !this.isRemoteDockerHost()}
+                        helperText={
+                            this.props.native.dockerEnabled && this.isRemoteDockerHost()
+                                ? I18n.t('Address of the remote Docker host, reachable from ioBroker')
+                                : undefined
+                        }
                     />
+                    {this.props.native.dockerEnabled && this.isRemoteDockerHost() && (
+                        <>
+                            <br />
+                            <TextField
+                                sx={{ width: { xs: '100%', md: 400 }, mr: { md: 2 }, mb: 2 }}
+                                variant="standard"
+                                label={I18n.t('gRPC Bind Address (remote Docker host)')}
+                                placeholder="127.0.0.1"
+                                error={
+                                    !!this.props.native.dockerGrpcBind &&
+                                    !/^((25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(25[0-5]|2[0-4]\d|1?\d?\d)$/.test(
+                                        this.props.native.dockerGrpcBind.trim(),
+                                    )
+                                }
+                                helperText={
+                                    this.props.native.dockerGrpcBind &&
+                                    !/^((25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(25[0-5]|2[0-4]\d|1?\d?\d)$/.test(
+                                        this.props.native.dockerGrpcBind.trim(),
+                                    )
+                                        ? I18n.t('Invalid IPv4 address (e.g. 0.0.0.0 or 192.168.1.20)')
+                                        : I18n.t(
+                                              'Use 0.0.0.0 or a specific interface address to be reachable. Unencrypted and unauthenticated - see README',
+                                          )
+                                }
+                                value={this.props.native.dockerGrpcBind || ''}
+                                type="text"
+                                onChange={e => this.props.onChange('dockerGrpcBind', e.target.value)}
+                                margin="normal"
+                            />
+                        </>
+                    )}
                     <br />
                     <TextField
                         sx={{ width: { xs: '100%', md: 400 }, mr: { md: 2 }, mb: 2 }}

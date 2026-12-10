@@ -15,7 +15,8 @@ const net = require('node:net');
 const { I18n } = require('@iobroker/adapter-core');
 const { DockerManager } = require('@iobroker/plugin-docker');
 const { Hems } = require('./lib/hems');
-const { registerUsedResource } = require('./lib/usedResources');
+const { registerManagedContainerPorts } = require('./lib/usedResources');
+const { resolveManagedTarget } = require('./lib/dockerTarget');
 
 class EebusGo extends utils.Adapter {
     /**
@@ -384,7 +385,32 @@ class EebusGo extends utils.Adapter {
                 return;
             }
 
-            this.config.grpcEndpoint = '127.0.0.1:50051';
+            const target = resolveManagedTarget(this.config, this.getDockerApi());
+            if (target.error) {
+                this.log.error(target.error);
+                return;
+            }
+            if (target.resetBind) {
+                // The compose file is rendered from the stored config before onReady, so the local sidecar
+                // would bind to the stale address. Reset it; the config change restarts the adapter.
+                this.log.warn(
+                    `dockerGrpcBind "${this.config.dockerGrpcBind}" is only used for remote Docker hosts; resetting it to ${target.bind}`,
+                );
+                await this.extendForeignObjectAsync(`system.adapter.${this.namespace}`, {
+                    native: { dockerGrpcBind: target.bind },
+                });
+                return;
+            }
+            for (const w of target.warnings) {
+                this.log.warn(w);
+            }
+            this.config.grpcEndpoint = target.grpcEndpoint;
+            if (target.remote) {
+                this.log.warn(
+                    `Managed container runs on remote Docker host; connecting to ${target.grpcEndpoint}. ` +
+                        'Make sure the Docker API and gRPC port are protected (TLS, trusted network or firewall).',
+                );
+            }
 
             // Restore certs to the Docker volume before the container starts.
             // The compose file has iobWaitForReady=true, so the container won't start
@@ -397,12 +423,9 @@ class EebusGo extends utils.Adapter {
                 await dockerPlugin.instanceIsReady();
             }
 
-            // The container runs in the host network: gRPC on 127.0.0.1:50051 and the EEBUS service on servicePort
-            registerUsedResource(this, 'tcpPort', { port: 50051, bind: '127.0.0.1' }).catch(() => {});
-            const servicePort = Number(this.config.servicePort);
-            if (servicePort > 0) {
-                registerUsedResource(this, 'tcpPort', { port: servicePort }).catch(() => {});
-            }
+            // A local container runs in the host network: gRPC on 127.0.0.1:50051 and the EEBUS service on
+            // servicePort. Ports of a container on a remote Docker host are not occupied on this host.
+            registerManagedContainerPorts(this, target.remote, Number(this.config.servicePort)).catch(() => {});
         }
 
         if (!this.config.grpcEndpoint) {

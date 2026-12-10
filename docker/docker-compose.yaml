@@ -7,7 +7,7 @@ services:
         restart: unless-stopped
         network_mode: 'host'
         environment:
-            GRPC_ENDPOINT: '127.0.0.1:50051'
+            GRPC_ENDPOINT: '${config.dockerGrpcBind:-127.0.0.1}:50051'
             CRT_PATH: '/certs/myhems_cert'
             KEY_PATH: '/certs/myhems_key'
             LOG_LEVEL: '${config.dockerLogLevel:-info}'
