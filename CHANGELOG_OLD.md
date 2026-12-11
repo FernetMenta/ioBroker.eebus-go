@@ -1,4 +1,9 @@
 # Older changes
+## 1.4.0 (2026-12-07)
+
+- (@GermanBluefox) With the Docker container enabled, its ports (gRPC 50051 and the EEBUS service port) are reported to js-controller 8, which warns when a port is used twice. Not reported if the Docker host is remote
+- bump dependencies
+
 ## 1.3.4 (2026-11-16)
 
 - fix(lpc,lpp): reconnect to the gRPC server when the CS-LPC/CS-LPP event streams drop (#94)

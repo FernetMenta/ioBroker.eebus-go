@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "eebus-go",
-    "version": "1.5.2",
+    "version": "1.5.3",
     "news": {
+      "1.5.3": {
+        "en": "fix: translate the new remote Docker admin strings (#113)",
+        "de": "Fix: Übersetze die neuen Docker Admin Strings (#113)",
+        "ru": "исправление: переведите новые строки удаленного администратора Docker (#113)",
+        "pt": "correção: traduza os novos textos remotos do Docker (#113)",
+        "nl": "oplossing: vertaal de nieuwe Docker admin-tekenreeksen op afstand (#113)",
+        "fr": "fix : traduisez les nouvelles chaînes Docker admin (#113)",
+        "it": "fix: traduce i nuovi admin remoti di Docker (#113)",
+        "es": "fix: traduzca las nuevas cadenas remotas de Docker (#113)",
+        "pl": "poprawka: przetłumacz nowe zdalne ciągi administratora Dockera (#113)",
+        "uk": "виправлення: переклад нових віддалених рядків адміністратора Docker (#113)",
+        "zh-cn": "修复：翻译新的远程 Docker 管理员字符串 (#113)"
+      },
       "1.5.2": {
         "en": "fix: support managed containers on remote Docker hosts with an explicit gRPC endpoint and bind address; remote ports are no longer registered as used locally; document security concerns (#112)\nupdate dependencies",
         "de": "Fix: unterstützt verwaltete Container auf Docker-Hosts mit explizitem gRPC-Endpunkt und Bind-Adresse; Remote-Ports werden nicht mehr lokal genutzt; Sicherheitsbedenken dokumentieren (#112)\nAbhängigkeiten updaten",
@@ -80,19 +93,6 @@
         "pl": "fix (lpc, lpp): ponownie połącz się z serwerem gRPC po upuszczeniu strumieni zdarzeń CS-LPC/CS-LPP (#94)\nbump @iobroker /testing do 6.3.2",
         "uk": "виправлення (lpc, lpp): повторне підключення до сервера gRPC, коли потоки подій CS-LPC/CS-LPP випадають (#94)\nbump @iobroker /тестування до 6.3.2",
         "zh-cn": "修复 (lpc, lpp)：当 CS-LPC/CS-LPP 事件流丢失时重新连接到 gRPC 服务器 (#94)\n将 @iobroker /testing 升级到 6.3.2"
-      },
-      "1.3.3": {
-        "en": "bump container image to ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (now really)",
-        "de": "Bump Container-Image auf ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (jetzt echt)",
-        "ru": "переместите изображение контейнера в ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (теперь действительно)",
-        "pt": "mude a imagem para ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (agora mesmo)",
-        "nl": "bump de afbeelding van de container naar ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (nu echt)",
-        "fr": "envoyer l'image du conteneur à ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (en fait)",
-        "it": "bump container a ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (ora davvero)",
-        "es": "cambiar la imagen del contenedor a ghcr.io/fernetmenta/eebus-grpc:v2.0.4 (ahora sí)",
-        "pl": "bump image kontenera do ghcr.io/fernetmenta/eebus-grpc:V2.0.4 (teraz naprawdę)",
-        "uk": "перенесіть зображення контейнера до ghcr.io/fernetmenta/eebus-grpc: v2.0.4 (тепер справді)",
-        "zh-cn": "将容器镜像升级到 ghcr.io/fernetmenta/eebus-grpc: v2.0.4（现在真的）"
       }
     },
     "titleLang": {
