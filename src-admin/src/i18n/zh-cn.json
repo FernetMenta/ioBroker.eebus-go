@@ -39,8 +39,8 @@
     "Type": "类型",
     "Use selected SKI as ControlBox SKI": "使用选定的 SKI 作为 ControlBox SKI",
     "gRPC Endpoint": "gRPC 端点",
-    "Address of the remote Docker host, reachable from ioBroker": "Address of the remote Docker host, reachable from ioBroker",
-    "gRPC Bind Address (remote Docker host)": "gRPC Bind Address (remote Docker host)",
-    "Use 0.0.0.0 or a specific interface address to be reachable. Unencrypted and unauthenticated - see README": "Use 0.0.0.0 or a specific interface address to be reachable. Unencrypted and unauthenticated - see README",
-    "Invalid IPv4 address (e.g. 0.0.0.0 or 192.168.1.20)": "Invalid IPv4 address (e.g. 0.0.0.0 or 192.168.1.20)"
+    "Address of the remote Docker host, reachable from ioBroker": "可从 ioBroker 访问的远程 Docker 主机地址",
+    "gRPC Bind Address (remote Docker host)": "gRPC 绑定地址（远程 Docker 主机）",
+    "Use 0.0.0.0 or a specific interface address to be reachable. Unencrypted and unauthenticated - see README": "使用 0.0.0.0 或特定接口地址以便可访问。未加密且无身份验证 - 请参阅 README",
+    "Invalid IPv4 address (e.g. 0.0.0.0 or 192.168.1.20)": "无效的 IPv4 地址（例如 0.0.0.0 或 192.168.1.20）"
 }
