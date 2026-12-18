@@ -178,7 +178,7 @@
     "grpcEndpoint": "localhost:50051",
     "servicePort": 4715,
     "serialNumber": "123456",
-    "heartbeatTimeoutSeconds": 30,
+    "heartbeatTimeoutSeconds": 60,
     "controlboxSki": "",
     "contractualConsumptionNominalMax": 30000,
     "lpcMinimumAssuredPower": 4200,
