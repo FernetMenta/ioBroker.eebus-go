@@ -204,7 +204,7 @@ WEB_ADDR=192.168.171.49 ./device-tester -p 4815 -c cert.pem -k key.pem
 
 ## License
 
-Copyright (c) 2024-2026 FernetMenta <fernetmenta@online.de>
+Copyright (c) 2024-2027 FernetMenta <fernetmenta@online.de>
 
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
